@@ -19,7 +19,7 @@ Decorators provided allow a passing of parameters by name as well as a call logg
 # naming conventions
 # ruff: noqa: N801, N802, N803, N806, N812, N813, N815, N816, N818, N999
 # others
-# ruff: noqa: B009, PLR1702, PLR2004, SIM102
+# ruff: noqa: B009, PLR1702, PLR2004, RUF105, SIM102
 
 # fmt: off
 

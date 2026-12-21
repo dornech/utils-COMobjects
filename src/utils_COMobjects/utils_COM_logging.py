@@ -25,7 +25,7 @@ Module provides a mixin class to enable logging for Python-based COM object.
 # boolean-type arguments
 # ruff: noqa: FBT001, FBT002
 # others
-# ruff: noqa: B019, E115, E501, DTZ005, PLW1514, SIM102, SIM115
+# ruff: noqa: B019, E115, E501, DTZ005, PLW1514, RUF105, SIM102, SIM115
 #
 # disable mypy errors
 # mypy: disable-error-code = "attr-defined, union-attr"

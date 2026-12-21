@@ -18,12 +18,12 @@ hereupon) without as well as with typelib attributes.
 # boolean-type arguments
 # ruff: noqa: FBT001, FBT002
 # others
-# ruff: noqa: B007, B904, E501, E721, PLR1702, PLR1714, PLR5501, PLR6201, SIM102
+# ruff: noqa: B007, B904, E501, E721, PLR1702, PLR1714, PLR5501, PLR6201, RUF105, SIM102
 #
 # disable mypy errors
 # - mypy error "'object' has no attribute 'xyz' [attr-defined]" when accessing attributes of
 #   dynamically bound wrapped COM object
-# mypy: disable-error-code = attr-defined
+# mypy: disable-error-code = "arg-type, attr-defined, operator, union-attr"
 
 # fmt: off
 
@@ -43,8 +43,8 @@ import win32com.server
 import winreg
 from uuid import UUID
 
-import utils_COM_classes as COMclass
-import utils_COM_typelib as UtilsCOMTypeLib
+import utils_COMobjects.utils_COM_classes as COMclass
+import utils_COMobjects.utils_COM_typelib as UtilsCOMTypeLib
 
 
 

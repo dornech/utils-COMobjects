@@ -19,6 +19,9 @@ Set of submodules contains:
 # ruff: noqa: E302, E303
 # naming conventions
 # ruff: noqa: N801, N802, N803, N806, N812, N813, N815, N816, N818, N999
+# others
+# ruff: noqa: RUF105
+
 
 # fmt: off
 
@@ -27,8 +30,8 @@ Set of submodules contains:
 # version determination - latest import requirement for hatch-vcs-footgun-example
 from utils_COMobjects.version import __version__
 
-import utils_COM_classes as COMclass
-import utils_COM_logging as COMlogging
-import utils_COM_checkreg as UtilsCOMcheckreg
-import utils_COM_decorators as UtilsCOMdecorators
+import utils_COMobjects.utils_COM_classes as COMclass
+import utils_COMobjects.utils_COM_logging as COMlogging
+import utils_COMobjects.utils_COM_checkreg as UtilsCOMcheckreg
+import utils_COMobjects.utils_COM_decorators as UtilsCOMdecorators
 # import utils_COM_typelib as UtilsCOMTypeLib -> imported and used in UtilsCOMcheckreg

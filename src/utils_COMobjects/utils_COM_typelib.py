@@ -31,10 +31,10 @@ Module provides experimental typelib support.
 # naming conventions
 # ruff: noqa: N801, N802, N803, N806, N812, N813, N815, N816, N818, N999
 # others
-# ruff: noqa: B007, B009, E501, F841, PLR1702, PLR0914, PLW1514, Q003, S605, SIM102, SIM108, UP031
+# ruff: noqa: B007, B009, E501, F841, PLR1702, PLR0914, PLW0717, PLW1514, Q003, RUF105, S605, SIM102, SIM108, UP031
 #
 # disable mypy errors
-# mypy: disable-error-code = "arg-type, truthy-function, var-annotated"
+# mypy: disable-error-code = "arg-type, call-arg, operator, truthy-function, var-annotated"
 
 # fmt: off
 

@@ -2,7 +2,69 @@
 
 
 
+## [v1.1.1](https://github.com/dornech/utils-COMobjects/releases/tag/v1.1.1)  (2026-12-21) 
+
+### Features
+
+- Template improvements and fixes - allow browser tests in GitHub Action by adding optional Chrome installer action
+(['3e62030'](https://github.com/dornech/utils-COMobjects/commit/3e620303b088b841726e23dc9f79f512a2e30465))
+- Template improvements - reorganize/group tests, dependency check in pre-commit
+(['e5a2f4e'](https://github.com/dornech/utils-COMobjects/commit/e5a2f4e5f03d6b5e7c64e6b7d2df1495f4b61903))
+
+### Bug fixes
+
+- Adjustment new ruff-version (RUF105)
+(['747334e'](https://github.com/dornech/utils-COMobjects/commit/747334ec127876d904771e5d99fbadfb273e58c1))
+- Adjust release-drafter.yml and draft.yml for v8 of GitHub release-drafter
+(['4839d00'](https://github.com/dornech/utils-COMobjects/commit/4839d00e98dc40c3afc61a11be7f36ef0792cef0))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix test_version.py
+(['072c01e'](https://github.com/dornech/utils-COMobjects/commit/072c01ed431d062954e3819d4f2f92365098c8e3))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix version.py
+(['1bf3d3b'](https://github.com/dornech/utils-COMobjects/commit/1bf3d3b1f3107f80092719853bd5aa403a888f94))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0
+(['1b7c970'](https://github.com/dornech/utils-COMobjects/commit/1b7c97082affd4b8d78b6444d4e17380c4c5b489))
+- Add "fetch-depth: 0" to checkout macro in GitHub Actions
+(['b8d3918'](https://github.com/dornech/utils-COMobjects/commit/b8d391859df10ae7cd4542b48b2057e040a44b27))
+- No testcases marked local considered in GitHub Action for build-test
+(['925505a'](https://github.com/dornech/utils-COMobjects/commit/925505a56acce1b520e61573ca77c87aad8933ea))
+- Optimize GitHub actions resource usage, avoid especially very expensive macOS-actions
+(['7f538e4'](https://github.com/dornech/utils-COMobjects/commit/7f538e410b49a9ac5180a689b1fe7dbf9b226cab))
+- Adjust minimum Python version to 3.11 and other fixes
+(['05a7d9e'](https://github.com/dornech/utils-COMobjects/commit/05a7d9e17d240f83eb9f9b6dedf4ba6840022b1e))
+- Update version.py
+(['de57848'](https://github.com/dornech/utils-COMobjects/commit/de57848b72070b539c3285a1f7090136b8c86ea4))
+- Correct commitizen config
+(['6159eef'](https://github.com/dornech/utils-COMobjects/commit/6159eefb7fd6007a020cbb77e08369f516629158))
+
+### Testing
+
+
+### Build system
+
+- **deps**: Bump release-drafter/release-drafter from 7 to 8
+ (['865f73d'](https://github.com/dornech/utils-COMobjects/commit/865f73da10c4a32c37d8ac14c3d9b2423be8976d))
+- **deps**: Bump crazy-max/ghaction-github-labeler from 6.0.0 to 7.0.0
+ (['56de892'](https://github.com/dornech/utils-COMobjects/commit/56de892875de3be6feea3fddf180efde43ba3d34))
+- **deps**: Fix dependabot.yml to avoid errors during execution
+ (['97b6a1e'](https://github.com/dornech/utils-COMobjects/commit/97b6a1ea75237170006bedd72c8a17a19ef8f342))
+- **deps**: Bump sigstore/gh-action-sigstore-python from 3.4.0 to 3.5.0
+ (['74522d0'](https://github.com/dornech/utils-COMobjects/commit/74522d0e4bdc173b0fb907019d1e698a9eaa5dd7))
+- **deps**: Bump actions/setup-python from 6 to 7
+ (['27c0232'](https://github.com/dornech/utils-COMobjects/commit/27c02324c0646e60417b8ff01f82f9c2e11eb9d2))
+- **deps**: Bump actions/checkout from 6 to 7
+ (['2f67afb'](https://github.com/dornech/utils-COMobjects/commit/2f67afbbf70f68a480caf3eb5c0be32ca429f6bf))
+
+### Chores
+
+- Disable new docsig rules SIG305, SIG306 in pyproject.toml
+(['50343db'](https://github.com/dornech/utils-COMobjects/commit/50343db2dc6e14a76c9438b502e8d4c1439f5bc0))
+
 ## [v1.1.0](https://github.com/dornech/utils-COMobjects/releases/tag/v1.1.0)  (2026-06-18) 
+
+### Features
+
+- Switch from mkdocs and mkdocs-theme material to properdocs with theme materialx
+(['484b309'](https://github.com/dornech/utils-COMobjects/commit/484b30916aafd3293d31f16d9ef538d89d3d8ca7))
 
 ### Bug fixes
 
@@ -56,12 +118,13 @@
 - Additional GitHub action - test documentation build
 (['6ceb6da'](https://github.com/dornech/utils-COMobjects/commit/6ceb6da512cc9af02d5ede11dbbd384ca0b50a1c))
 
-### Features
-
-- Switch from mkdocs and mkdocs-theme material to properdocs with theme materialx
-(['484b309'](https://github.com/dornech/utils-COMobjects/commit/484b30916aafd3293d31f16d9ef538d89d3d8ca7))
 
 ## [v1.0.0](https://github.com/dornech/utils-COMobjects/releases/tag/v1.0.0)  (2025-10-28) 
+
+### Features
+
+- Include new version of hatch-vcs-footgun
+(['ac09b66'](https://github.com/dornech/utils-COMobjects/commit/ac09b66d4b7f1e79c10ec175015fdb1d96d1c4cf))
 
 ### Bug fixes
 
@@ -90,11 +153,6 @@
  (['d0456b2'](https://github.com/dornech/utils-COMobjects/commit/d0456b2188c7dee657779b0eabdf06df77826c7b))
 - Initial commit
 (['0f5d560'](https://github.com/dornech/utils-COMobjects/commit/0f5d560b9bb73a4735cdc6fed1813b88c3df993b))
-
-### Features
-
-- Include new version of hatch-vcs-footgun
-(['ac09b66'](https://github.com/dornech/utils-COMobjects/commit/ac09b66d4b7f1e79c10ec175015fdb1d96d1c4cf))
 
 ### Initial commit
 
